@@ -101,6 +101,10 @@ const lightboxClose = document.getElementById("lightboxClose");
 
 function openLightbox(button) {
   lightboxImage.src = button.dataset.image;
+  lightboxImage.onerror = () => {
+    lightboxImage.onerror = null;
+    lightboxImage.src = button.dataset.fallback;
+  };
   lightboxImage.alt = button.dataset.caption;
   lightboxCaption.textContent = button.dataset.caption;
   lightbox.hidden = false;
