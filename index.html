@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year - Jay Prakash Verma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=7">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <main class="wish-card">
+    <div class="stars" aria-hidden="true"></div>
+
+    <button class="poster-button" type="button" data-image="assets/jay-poster.png" data-caption="Jay Prakash Verma - Software Tester Poster" aria-label="View software tester poster">
+      <img src="assets/jay-poster.png" alt="Jay's software tester poster" class="poster-mini">
+    </button>
+
+    <div class="hero-row">
+      <header class="hero-title">
+        <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+        <h1>Happy</h1>
+      </header>
+
+      <section class="portrait-panel" aria-label="Portrait of Jay Prakash Verma">
+        <div class="portrait-glow"></div>
+        <span class="side-label" aria-hidden="true">NEW</span>
+        <button class="portrait-button" type="button" data-image="assets/jay-photo.jpeg" data-caption="Jay Prakash Verma" aria-label="View Jay Prakash Verma's photo">
+          <img src="assets/jay-photo.jpeg" alt="Jay Prakash Verma" class="portrait">
+        </button>
+        <div class="year-ring" aria-hidden="true"><span>YEAR</span><small>2027</small></div>
+      </section>
+    </div>
+
+    <section class="wish-panel">
+      <p class="name">Aapke aur aapke poore parivaar ko</p>
+      <p class="message">Meri taraf se aap sabko naye saal ki dher saari shubhkamnayein!<br>Yeh saal aapke ghar mein khushiyan, sehat, sukoon aur kamyabi laaye.</p>
+      <p class="signature">Dil se, Jay Prakash Verma</p>
+      <div class="divider"><span>✦</span></div>
+      <div class="countdown" aria-label="Countdown to midnight">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </section>
+  </main>
+
+  <button class="sound-button" id="soundButton" type="button" aria-label="Turn celebration sound on">♪</button>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close image preview">×</button>
+    <img id="lightboxImage" src="" alt="">
+    <p id="lightboxCaption"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
